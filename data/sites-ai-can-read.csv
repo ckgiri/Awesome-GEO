@@ -1,0 +1,35 @@
+Site,Type,Page tested,ChatGPT (OAI-SearchBot),Claude (Claude-SearchBot),Perplexity (PerplexityBot),Google (Googlebot),Bing (Bingbot),Checked on
+Trustpilot,Reviews,https://www.trustpilot.com/review/example.com,Yes,Yes,Yes,Yes,Yes,2027-01-01
+G2,Reviews,https://www.g2.com/products/slack/reviews,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Capterra,Reviews,https://www.capterra.com/p/135003/Slack/,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Gartner Peer Insights,Reviews,https://www.gartner.com/reviews/home,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Better Business Bureau,Reviews,https://www.bbb.org/us/ca,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Yelp,Reviews,https://www.yelp.com/biz/example,No,No,No,Yes,Yes,2027-01-01
+Tripadvisor,Reviews,https://www.tripadvisor.com/Restaurants,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Foursquare,Maps and listings,https://foursquare.com/v/example,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Reddit,Communities,https://www.reddit.com/r/smallbusiness/,No,No,No,No,No,2027-01-01
+Quora,Communities,https://www.quora.com/What-is-SEO,No,No,No,Yes,No,2027-01-01
+Hacker News,Communities,https://news.ycombinator.com/item?id=1,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Indie Hackers,Communities,https://www.indiehackers.com/products,No,No,No,Yes,Yes,2027-01-01
+Facebook,Communities,https://www.facebook.com/groups/example,No,No,No,Yes,Yes,2027-01-01
+YouTube,Social and video,https://www.youtube.com/watch?v=abc,Yes,Yes,Yes,Yes,Yes,2027-01-01
+LinkedIn,Social and video,https://www.linkedin.com/company/microsoft,Yes,Yes,No,Yes,Yes,2027-01-01
+X,Social and video,https://x.com/openai,No,No,No,Yes,Yes,2027-01-01
+Pinterest,Social and video,https://www.pinterest.com/ideas/,No,No,No,Yes,Yes,2027-01-01
+Bluesky,Social and video,https://bsky.app/profile/bsky.app,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Wikipedia,Company facts,https://en.wikipedia.org/wiki/Example,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Wikidata,Company facts,https://www.wikidata.org/wiki/Q1,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Crunchbase,Company facts,https://www.crunchbase.com/organization/openai,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Product Hunt,Software and code,https://www.producthunt.com/products/slack,Yes,Yes,Yes,Yes,Yes,2027-01-01
+AlternativeTo,Software and code,https://alternativeto.net/software/slack/,Yes,Yes,Yes,Yes,Yes,2027-01-01
+SaaSHub,Software and code,https://www.saashub.com/slack,Yes,Yes,Yes,Yes,Yes,2027-01-01
+GitHub,Software and code,https://github.com/openai/openai-python,Yes,Yes,Yes,Yes,Yes,2027-01-01
+PyPI,Software and code,https://pypi.org/project/requests/,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Hugging Face,Software and code,https://huggingface.co/openai,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Amazon,Shops,https://www.amazon.com/dp/B000000000,No,No,No,Yes,Yes,2027-01-01
+eBay,Shops,https://www.ebay.com/itm/1,Yes,Yes,No,Yes,Yes,2027-01-01
+Etsy,Shops,https://www.etsy.com/listing/1/example,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Walmart,Shops,https://www.walmart.com/ip/1,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Medium,Writing,https://medium.com/@example/post,Yes,Yes,Yes,Yes,Yes,2027-01-01
+DEV,Writing,https://dev.to/ben,Yes,Yes,Yes,Yes,Yes,2027-01-01
+Substack,Writing,https://substack.com/home,Yes,Yes,Yes,Yes,Yes,2027-01-01

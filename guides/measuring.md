@@ -21,7 +21,9 @@ Report all four. Mentions alone look good on a slide and pay no bills.
 
 ## Find AI visits in your analytics
 
-Make a group for visits from these addresses:
+Google Analytics now has an [AI Assistant channel](https://support.google.com/analytics/answer/9756891) that does this for you. Open your traffic report and look for it. It covers ChatGPT, Gemini, DeepSeek, Copilot, Grok and others.
+
+To see each tool on its own, or if you use another analytics tool, make a group for visits from these addresses. The [templates page](templates.md#5-see-ai-visits-in-google-analytics) has the rules to copy:
 
 `chatgpt.com`, `perplexity.ai`, `gemini.google.com`, `copilot.microsoft.com`, `claude.ai`, `meta.ai`
 
@@ -34,7 +36,7 @@ AI Overview clicks look like normal Google visits in your analytics. Use Search 
 
 ## A free tracking sheet
 
-Make a sheet with these columns, and one row for each time you ask:
+Download the [ready-made sheet](../data/tracking-sheet.csv), or make one with these columns. Use one row for each time you ask:
 
 | Date | Tool | Country | Question | Brands named, in order | Were we named? | Were we linked? | Pages linked |
 |---|---|---|---|---|---|---|---|

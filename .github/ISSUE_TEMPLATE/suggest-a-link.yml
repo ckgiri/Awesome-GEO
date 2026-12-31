@@ -1,0 +1,27 @@
+name: Suggest a link
+description: A study, tool, guide or official page we should add
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The original source, please
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?
+      description: One or two sentences, with one real number if there is one
+    validations:
+      required: true
+  - type: dropdown
+    id: yours
+    attributes:
+      label: Do you work on it or earn from it?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true

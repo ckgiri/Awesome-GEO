@@ -1,0 +1,14 @@
+name: Report a mistake
+description: A dead link, a wrong number or an old fact
+title: "Fix: "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and where?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the right information

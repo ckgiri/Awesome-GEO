@@ -1,0 +1,4 @@
+(()=>{const k='geo:'+location.pathname;let s={};try{s=JSON.parse(localStorage[k]||'{}')}catch{}
+const b=[...document.querySelectorAll('li.task input')],o=document.getElementById('done'),n=()=>{if(o)o.textContent=b.filter(x=>x.checked).length+' of '+b.length+' done'};
+b.forEach((x,i)=>{x.disabled=false;x.checked=!!s[i];x.onchange=()=>{s[i]=x.checked;try{localStorage[k]=JSON.stringify(s)}catch{}n()}});n();
+const f=document.getElementById('find');if(f){const r=[...document.querySelectorAll('tbody tr')],c=document.getElementById('count');f.oninput=()=>{const q=f.value.toLowerCase().split(/\s+/).filter(Boolean);let m=0;r.forEach(t=>{const y=q.every(w=>t.textContent.toLowerCase().includes(w));t.hidden=!y;m+=y});c.textContent=q.length?m+' found':'';document.querySelectorAll('.t').forEach(d=>d.hidden=!d.querySelector('tbody tr:not([hidden])'))}}})();

@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Awesome GEO: Generative Engine Optimization. How to get found and cited by ChatGPT, Google AI, Gemini, Perplexity, Copilot and Claude" width="100%"></p>
 
-# Awesome GEO
+# Awesome GEO: Generative Engine Optimization List and Guides
 
-> A curated list of guides, research, tools and official rules for **Generative Engine Optimization (GEO)**, also called AEO or AI SEO. Written in plain English, with a source for every number.
+> A curated list of guides, research, tools and official rules for **Generative Engine Optimization (GEO)**, also called answer engine optimization (AEO), LLMO or AI SEO. Learn how to get your site found and cited by ChatGPT, Google AI Overviews, Gemini, Copilot, Perplexity and Claude. In plain English, with a source for every number.
 
 <p align="center">
   <a href="#start-here"><b>Start here</b></a> ·
@@ -11,23 +11,28 @@
   <a href="guides/30-day-plan.md"><b>30 day plan</b></a> ·
   <a href="#tools"><b>Tools</b></a> ·
   <a href="#research"><b>Research</b></a> ·
-  <a href="#questions-people-ask"><b>FAQ</b></a>
+  <a href="#questions-people-ask"><b>FAQ</b></a> ·
+  <a href="https://ckgiri.github.io/Awesome-GEO/"><b>Website</b></a>
 </p>
 
 **What makes this list different**
 
 - **It tells you what does not work.** Several popular GEO tips fail when someone tests them.
 - **Every study has a label,** so you know if a number comes from a scientist, from Google, or from a company that sells a GEO tool.
-- **Every link was opened by a checker** on 1 January 2027, and every paper was matched with its arXiv record.
+- **Links were tested by a script** on 1 January 2027, and every paper was matched with its arXiv record.
+- **It has its own test.** We checked [which of 34 review, social and profile sites](guides/where-to-get-mentioned.md) let AI search bots in.
 - **You can start without paying.** The best reports are free, and they come from Google and Microsoft.
 
 ## Contents
 
 - [What is GEO?](#what-is-geo)
+- [GEO vs SEO vs AEO](#geo-vs-seo-vs-aeo)
 - [Is it worth your time?](#is-it-worth-your-time)
 - [Start here](#start-here)
 - [What works and what does not](#what-works-and-what-does-not)
+- [How each AI tool finds pages](#how-each-ai-tool-finds-pages)
 - [Guides in this repo](#guides-in-this-repo)
+- [What changed in 2026](#what-changed-in-2026)
 - [Official rules from each AI company](#official-rules-from-each-ai-company)
 - [AI bots](#ai-bots)
 - [Tools](#tools): [free reports](#free-reports-from-the-source), [free checks](#free-one-time-checks), [open source](#open-source-tools), [paid](#paid-tracking-tools)
@@ -49,7 +54,16 @@ Say someone asks ChatGPT, "Which dishwasher is quiet enough for an open kitchen?
 
 <p align="center"><img src="assets/how-ai-answers-work.svg" alt="Five steps of an AI answer: a question, hidden searches, finding pages, choosing pages, and the answer, with one thing you can do at each step" width="100%"></p>
 
-You will see many names for this work: GEO, AEO, LLMO, AI SEO. They mean almost the same thing. Google says that for its own search, this work is ["still SEO"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
+## GEO vs SEO vs AEO
+
+| | SEO | GEO |
+|---|---|---|
+| **Goal** | A high place in a list of links | A mention, a quote or a link inside an AI answer |
+| **Where** | Google and Bing results | ChatGPT, AI Overviews, AI Mode, Gemini, Copilot, Perplexity, Claude |
+| **Searches** | Typed by the user | Written by the AI from the user's question |
+| **Count** | Rank, clicks, sales | Mentions, citations, visits, sales |
+
+You will see many names for this work: GEO, AEO, LLMO, AI SEO. They mean almost the same thing. Google says that for its own search, this work is ["still SEO"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Read the [full comparison](guides/geo-vs-seo-vs-aeo.md).
 
 ## Is it worth your time?
 
@@ -77,6 +91,7 @@ So: AI visits are small and growing fast, while clicks from Google are shrinking
 | **Preprint** | A paper that other scientists have not checked yet |
 | **Independent** | A study by a group that sells no GEO product |
 | **Vendor** | A study by a company that sells SEO or GEO tools. Often useful, but they gain from the result |
+| **Small test** | One site or a handful of clicks. A hint, no more |
 
 ## Start here
 
@@ -95,7 +110,9 @@ Do these ten things in this order. The first five cost nothing.
 
 | I am | Read this first |
 |---|---|
-| New to all of this | [30 day plan](guides/30-day-plan.md) |
+| New to all of this | [GEO vs SEO vs AEO](guides/geo-vs-seo-vs-aeo.md), then the [30 day plan](guides/30-day-plan.md) |
+| Asking "how do I get cited by ChatGPT?" | [Get cited by each AI tool](guides/get-cited-by-each-ai-tool.md) |
+| Known to nobody yet | [Where to get mentioned](guides/where-to-get-mentioned.md) |
 | Fixing a site today | [Checklist](guides/checklist.md) |
 | Writing pages | [How to write a page AI can quote](guides/writing-pages.md) |
 | Reporting to a boss or client | [How to measure GEO](guides/measuring.md) |
@@ -126,10 +143,28 @@ This chart comes from [OpenGEO](https://github.com/dcefferty/OpenGEO), an open e
 
 One warning from a [review of 45 studies](https://arxiv.org/abs/2607.14035): nobody has yet proven a method that gives a lasting gain across all AI engines. Anyone who promises you first place is guessing.
 
+## How each AI tool finds pages
+
+| AI tool | Where it finds pages | Bot to allow |
+|---|---|---|
+| **ChatGPT** | Its own search, and [partners that include Microsoft](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) | `OAI-SearchBot` |
+| **Google AI Overviews, AI Mode** | The [normal Google index](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) | `Googlebot` |
+| **Gemini app** | [Google Search](https://aistudio.google.com/docs/google-search) | `Googlebot`, with `Google-Extended` allowed |
+| **Copilot** | [Bing](https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access) | `Bingbot` |
+| **Perplexity** | [Its own search bot](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) | `PerplexityBot` |
+| **Claude** | [Web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search), helped by its own bot | `Claude-SearchBot`, `Claude-User` |
+| **Grok** | [Web search](https://docs.x.ai/docs/guides/tools/search-tools) and posts on X | Not named in the xAI pages we read |
+
+What to do for each one is in [Get cited by each AI tool](guides/get-cited-by-each-ai-tool.md).
+
 ## Guides in this repo
 
 | Guide | What you get |
 |---|---|
+| [GEO vs SEO vs AEO](guides/geo-vs-seo-vs-aeo.md) | What is the same, what is new, and which to do first |
+| [Get cited by each AI tool](guides/get-cited-by-each-ai-tool.md) | ChatGPT, Google AI, Gemini, Copilot, Perplexity, Claude, Grok and Meta AI, one by one |
+| [Where to get mentioned](guides/where-to-get-mentioned.md) | Which of 34 well-known sites let AI search bots in, from our own check |
+| [Templates](guides/templates.md) | Page outline, 20 questions, tracking sheet, emails, analytics rules and a report |
 | [Checklist](guides/checklist.md) | 40 checks, sorted by how much they matter |
 | [30 day plan](guides/30-day-plan.md) | One small job a day for a month |
 | [Writing pages](guides/writing-pages.md) | Before and after examples you can copy |
@@ -137,6 +172,17 @@ One warning from a [review of 45 studies](https://arxiv.org/abs/2607.14035): nob
 | [AI bots and robots.txt](guides/ai-bots.md) | Every main bot, what it does, and three ready robots.txt files |
 | [By type of site](guides/by-type-of-site.md) | Shops, local businesses, SaaS, blogs, news and developer docs |
 | [Buying GEO help](guides/buying-geo-help.md) | 12 questions to ask an agency or tool seller |
+
+## What changed in 2026
+
+| When | What happened |
+|---|---|
+| February | Bing Webmaster Tools began to show [which pages Copilot cites](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) |
+| June | Google wrote that llms.txt files [neither help nor harm](https://developers.google.com/search/updates) a site in Google Search |
+| June | Bing added [citation share](https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare), so you can compare yourself with other sites |
+| August | Google let every site [leave AI Overviews and AI Mode](https://support.google.com/webmasters/answer/16908024) and stay in normal search |
+| October | Anthropic began to follow a ["no AI training" signal](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) |
+| December | Search Console added [AI clicks and impression share](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) |
 
 ## Official rules from each AI company
 
@@ -170,6 +216,7 @@ Read these before any blog post. They are short, and they are the only pages tha
 ### OpenAI (ChatGPT)
 
 - [OpenAI crawlers](https://developers.openai.com/api/docs/bots) - Says plainly that sites blocking `OAI-SearchBot` will not be shown in ChatGPT search answers.
+- [How ChatGPT search ranks results](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) - Names three factors: relevance, recency and intent.
 - [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) - What users see and how sources appear.
 - [ChatGPT Business Hub](https://chatgpt.com/business-hub/) - Claim your business and correct its details.
 - [ChatGPT for merchants](https://chatgpt.com/merchants/) - Send a product feed.
@@ -177,11 +224,16 @@ Read these before any blog post. They are short, and they are the only pages tha
 ### Anthropic (Claude)
 
 - [Anthropic's bots and how to control them](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) - Three bots, three jobs. Also explains the "no AI training" signal it has followed since 30 October 2026.
+- [Web search in Claude](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) - When Claude searches and how it shows sources.
 - [Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) - How citations look in apps built on Claude.
 
 ### Perplexity
 
 - [Perplexity crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) - Includes firewall steps for Cloudflare and AWS.
+
+### xAI (Grok)
+
+- [Web search tool](https://docs.x.ai/docs/guides/tools/search-tools) - How Grok searches and opens pages. We found no xAI page for site owners.
 
 ### Others
 
@@ -225,7 +277,8 @@ These use real data from the company itself. No outside tool can match that. Set
 
 - [Google Search Console](https://search.google.com/search-console/about) - Impressions, clicks and click rate from AI Overviews, AI Mode and Discover.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - Citations in Copilot and Bing, and the searches that led to them.
-- Your web analytics - Look for visits from `chatgpt.com`, `perplexity.ai`, `gemini.google.com`, `copilot.microsoft.com` and `claude.ai`. See [Measuring](guides/measuring.md).
+- Google Analytics - Has a ready-made [AI Assistant channel](https://support.google.com/analytics/answer/9756891). It leaves out AI Overviews and AI Mode.
+- Your other web analytics - Look for visits from `chatgpt.com`, `perplexity.ai`, `gemini.google.com`, `copilot.microsoft.com` and `claude.ai`. See [Measuring](guides/measuring.md).
 - Your server logs - The only place that shows which AI bots visit you.
 
 ### Free one time checks
@@ -443,6 +496,8 @@ Before you pay, read [12 questions to ask a seller](guides/buying-geo-help.md).
 
 ### Data and code you can reuse
 
+- [Sites AI can read](data/sites-ai-can-read.csv) - Our own check of 34 sites and five search bots.
+- [GEO-bench data](https://huggingface.co/datasets/GEO-Optim/geo-bench) - 10,000 questions with web sources.
 - [GEO and GEO-bench](https://github.com/GEO-optim/GEO) - Code and data from the first GEO paper. Last updated in 2025.
 - [C-SEO Bench](https://github.com/parameterlab/c-seo-bench) - Tests of AI search tricks against classic SEO. Last updated in 2025.
 - [AutoGEO](https://github.com/cxcscmu/AutoGEO) - Learns what each engine prefers and rewrites pages to match.
@@ -466,6 +521,10 @@ Most of these come from companies that sell SEO tools. The data is often large a
 | [Google users and AI summaries](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), July 2025 | People click less and leave sooner. 1% clicked a link in the summary | Independent |
 | [AI search and news citations](https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests-according-to-new-tow-center-study/), March 2025 | AI search tools cited news wrongly in over 60% of tests | Independent |
 | [AEO and GEO benchmarks](https://www.conductor.com/academy/aeo-geo-benchmarks-report/), 2026 | Numbers for ten industries, to compare yourself with | Vendor |
+| [AI bots and the top 5,000 sites](https://seoaeogeo.app/blogs/ai-crawler-access-study-2026), October 2026 | On 9.8% of sites whose robots.txt allows three AI search bots, the firewall still refused at least one | Vendor |
+| [Clicks from ChatGPT and Claude](https://aiseolabnotes.com/notes/chatgpt-clicks-are-tagged-claude-clicks-are-not/), December 2026 | 20 of 20 ChatGPT clicks carried a tag. 0 of 20 Claude clicks did. One site only | Small test |
+| [ChatGPT's "Crawled" label](https://thegeolab.net/chatgpt-crawled-label-oai-searchbot/), November 2026 | The label did not reliably show the latest bot visit. One site only | Small test |
+| [Most cited sites](https://www.semrush.com/blog/most-cited-domains-ai/), November 2025 | ChatGPT cited Reddit in about 60% of answers, then in 10% six weeks later | Vendor |
 | [The rise of the AI crawler](https://vercel.com/blog/the-rise-of-the-ai-crawler) | How AI bots read pages, including JavaScript | Vendor |
 
 ## Standards and files
@@ -509,6 +568,8 @@ For shops, the basics still come first: a correct product feed, a clear price, s
 **Newsletters and news**
 
 - [Growth Memo](https://www.growth-memo.com/) - Kevin Indig's research on search and AI.
+- [SEOFOMO](https://seofomo.co/) - Aleyda Solis sends SEO and AI search news every Sunday.
+- [Marie Haynes](https://www.mariehaynes.com/marie-haynes-newsletter/) - Weekly notes on Google updates and AI.
 - [Lily Ray](https://lilyraynyc.substack.com/) - Search quality, spam and AI search.
 - [Search Engine Roundtable](https://www.seroundtable.com/) - Short daily posts on what changed.
 - [Search Engine Journal](https://www.searchenginejournal.com/) - News and explainers.
@@ -521,9 +582,17 @@ For shops, the basics still come first: a correct product feed, a clear price, s
 
 **Talk to people**
 
+- [The AEO Community](https://theaeocommunity.com/) - Free Slack group for marketers.
+- [The SEO Community](https://theseocommunity.com/) - Slack group for SEOs.
 - [r/GEO_ai](https://www.reddit.com/r/GEO_ai/) - GEO questions. Many posts are adverts, so read with care.
 - [r/TechSEO](https://www.reddit.com/r/TechSEO/) - Technical help.
 - [r/bigseo](https://www.reddit.com/r/bigseo/) - Working SEOs.
+
+**Meet people**
+
+- [GEO Conference](https://geo-conference.com/) - Miami on 10 June 2027 and New York on 25 June 2027. Small, 150 seats a city.
+- [brightonSEO](https://brightonseo.com/) - Brighton on 15 and 16 April 2027, San Diego on 9 and 10 September 2027.
+- [MozCon](https://moz.com/mozcon) - Moz's event for SEO and AI search.
 
 ## What to avoid
 
@@ -544,8 +613,14 @@ Mostly. Google says so for its own search. The parts that are new: AI tools writ
 **How long does it take?**
 Blocked bots can be fixed in a day. OpenAI and Perplexity say a robots.txt change takes about 24 hours. A changed page takes longer. On a typical site, OpenAI's search bot needed [28 days](https://arxiv.org/abs/2612.02670) to come back to half of the pages, and Perplexity's needed more than 90.
 
+**How do I get cited by ChatGPT?**
+Let `OAI-SearchBot` in, get your pages into Bing, state the exact answer on the page, and get named on sites ChatGPT already links to. OpenAI says it looks at [relevance, recency and intent](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization). See the [steps for each AI tool](guides/get-cited-by-each-ai-tool.md).
+
+**How do I show up in Google AI Overviews?**
+Get into normal Google results first. AI Overviews use the same index and [need no special file or markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Questions trigger them most often.
+
 **Do I need an llms.txt file?**
-No, not for AI search. Google ignores it and most of these files are never opened. It can help coding tools read developer docs.
+No, not for AI search. Google ignores it, says it does no harm, and most of these files are never opened. It can help coding tools read developer docs.
 
 **Does schema markup get me cited?**
 Probably not on its own. Keep it for normal search results, where it does have a clear use.
@@ -591,9 +666,10 @@ Find the page it links to and get that page fixed. State the correct fact clearl
 
 ## How this list is checked
 
-- A script opened every link on 1 January 2027. Links that did not open were left out.
+- A script opened the links on 1 January 2027, and dead ones were left out. Thirteen big sites, such as G2 and Amazon, turn scripts away, so those links go to their home pages.
 - Paper titles and dates come from arXiv. The one-line findings were written from each paper's abstract, so read the paper before you rely on one number.
 - Numbers from companies that sell GEO or SEO tools carry the label **Vendor**.
+- The 34 sites in our bot check were read once, on 1 January 2027. Sites change these files without notice.
 - Nobody paid to be here. Three entries are made by the maintainer, and each one says so.
 - AI tools helped with research and drafting. If you spot a mistake, [open an issue](../../issues) and it will be fixed.
 

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI bots and robots.txt: GPTBot, ClaudeBot and more</title>
+<meta name="description" content="What GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and other AI bots do, with three ready robots.txt files to copy.">
+<link rel="canonical" href="https://ckgiri.github.io/Awesome-GEO/ai-bots.html">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Awesome GEO"><meta property="og:title" content="AI bots and robots.txt: GPTBot, ClaudeBot and more"><meta property="og:description" content="What GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and other AI bots do, with three ready robots.txt files to copy."><meta property="og:url" content="https://ckgiri.github.io/Awesome-GEO/ai-bots.html"><meta property="og:image" content="https://ckgiri.github.io/Awesome-GEO/assets/social-preview.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta property="og:image:alt" content="Awesome GEO: a sentence from a web page quoted in an AI answer"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23ffd84a'/%3E%3Ctext x='24' y='35' font-size='32' font-family='Arial' font-weight='700' text-anchor='middle' fill='%230b1833'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"AI bots and robots.txt: GPTBot, ClaudeBot and more","description":"What GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and other AI bots do, with three ready robots.txt files to copy.","url":"https://ckgiri.github.io/Awesome-GEO/ai-bots.html","image":"https://ckgiri.github.io/Awesome-GEO/assets/social-preview.png","datePublished":"2026-12-31","dateModified":"2027-01-01","inLanguage":"en","author":{"@type":"Person","name":"CK Giri","url":"https://github.com/ckgiri"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome GEO","item":"https://ckgiri.github.io/Awesome-GEO/"},{"@type":"ListItem","position":2,"name":"AI bots","item":"https://ckgiri.github.io/Awesome-GEO/ai-bots.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<nav aria-label="Main"><div class="w"><a href="./">Home</a><a href="get-cited-by-each-ai-tool.html">Get cited</a><a href="checklist.html">Checklist</a><a href="tools.html">Tools</a><a href="research.html">Research</a><a href="ai-bots.html" aria-current="page">AI bots</a><a href="measuring.html">Measuring</a><a href="faq.html">FAQ</a></div></nav>
+<header><div class="w"><h1>AI bots and robots.txt</h1><p>Which bots to let in, which you can refuse, and files you can copy.</p></div></header>
+<main class="w" id="main">
+<details class="toc" open><summary>On this page</summary><ul><li><a href="#what-happens-if-you-block-each-one">What happens if you block each one</a></li><li><a href="#three-ready-robotstxt-files">Three ready robots.txt files</a></li><li><a href="#robotstxt-is-a-polite-request">robots.txt is a polite request</a></li><li><a href="#check-your-firewall">Check your firewall</a></li><li><a href="#is-that-bot-real">Is that bot real?</a></li></ul></details>
+
+<p><img src="assets/ai-bots.svg" alt="Search bots, visitor bots and training bots, and which to allow" width="1184" height="412"></p>
+<h2 id="what-happens-if-you-block-each-one">What happens if you block each one</h2>
+<div class="t" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th scope="col">Bot</th>
+<th scope="col">Company</th>
+<th scope="col">Job</th>
+<th scope="col">If you block it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>OAI-SearchBot</code></td>
+<td><a href="https://developers.openai.com/api/docs/bots">OpenAI</a></td>
+<td>Search</td>
+<td>You are not shown in ChatGPT search answers</td>
+</tr>
+<tr>
+<td><code>ChatGPT-User</code></td>
+<td>OpenAI</td>
+<td>Opens pages for a user</td>
+<td>robots.txt may not apply, says OpenAI</td>
+</tr>
+<tr>
+<td><code>GPTBot</code></td>
+<td>OpenAI</td>
+<td>Training</td>
+<td>Your content should not be used for training</td>
+</tr>
+<tr>
+<td><code>Claude-SearchBot</code></td>
+<td><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic</a></td>
+<td>Search</td>
+<td>You may be harder to find in Claude</td>
+</tr>
+<tr>
+<td><code>Claude-User</code></td>
+<td>Anthropic</td>
+<td>Opens pages for a user</td>
+<td>Claude cannot open your page for a question</td>
+</tr>
+<tr>
+<td><code>ClaudeBot</code></td>
+<td>Anthropic</td>
+<td>Training</td>
+<td>Future content is left out of training</td>
+</tr>
+<tr>
+<td><code>PerplexityBot</code></td>
+<td><a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers">Perplexity</a></td>
+<td>Search</td>
+<td>You may not appear in Perplexity</td>
+</tr>
+<tr>
+<td><code>Perplexity-User</code></td>
+<td>Perplexity</td>
+<td>Opens pages for a user</td>
+<td>It generally ignores robots.txt, says Perplexity</td>
+</tr>
+<tr>
+<td><code>Googlebot</code></td>
+<td><a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers">Google</a></td>
+<td>Search, AI Overviews, AI Mode</td>
+<td>You leave Google Search too. Do not do this to stop AI</td>
+</tr>
+<tr>
+<td><code>Google-Extended</code></td>
+<td>Google</td>
+<td>Setting for Gemini training and grounding</td>
+<td>No effect on Google Search</td>
+</tr>
+<tr>
+<td><code>Bingbot</code></td>
+<td><a href="https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0">Microsoft</a></td>
+<td>Search, Copilot</td>
+<td>You leave Bing and Copilot</td>
+</tr>
+<tr>
+<td><code>Applebot-Extended</code></td>
+<td><a href="https://support.apple.com/en-us/119829">Apple</a></td>
+<td>Setting for training</td>
+<td>You stay in Siri and Spotlight</td>
+</tr>
+<tr>
+<td><code>Meta-WebIndexer</code></td>
+<td><a href="https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers">Meta</a></td>
+<td>Search</td>
+<td>Meta AI may not cite you</td>
+</tr>
+<tr>
+<td><code>Amzn-SearchBot</code></td>
+<td><a href="https://developer.amazon.com/amazonbot">Amazon</a></td>
+<td>Search</td>
+<td>You may not appear in Alexa answers</td>
+</tr>
+<tr>
+<td><code>MistralAI-Index</code></td>
+<td><a href="https://docs.mistral.ai/robots">Mistral</a></td>
+<td>Search</td>
+<td>You may not appear in Mistral&#39;s assistant</td>
+</tr>
+<tr>
+<td><code>DuckAssistBot</code></td>
+<td><a href="https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot">DuckDuckGo</a></td>
+<td>Sources for AI answers</td>
+<td>Your normal DuckDuckGo ranking stays the same</td>
+</tr>
+<tr>
+<td><code>CCBot</code></td>
+<td><a href="https://commoncrawl.org/ccbot">Common Crawl</a></td>
+<td>Open web archive</td>
+<td>You leave an archive that many AI models are trained on</td>
+</tr>
+</tbody></table></div>
+<h2 id="three-ready-robotstxt-files">Three ready robots.txt files</h2>
+<p>Your robots.txt lives at <code>yourdomain.com/robots.txt</code>. If you have one already, add these lines to it and keep your own rules.</p>
+<p><strong>1. Open to everything.</strong> Best for most businesses that want to be found.</p>
+<pre><code>User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
+</code></pre>
+<p><strong>2. Yes to AI search, no to AI training.</strong> Best for publishers, artists and writers who still want readers.</p>
+<pre><code>User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: MistralAI-Training
+User-agent: CCBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
+</code></pre>
+<p>Two notes. Meta uses <code>Meta-ExternalAgent</code> for more than training, so read <a href="https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers">its page</a> first. <code>Google-Extended</code> also covers how Gemini apps use your pages for live answers.</p>
+<p><strong>3. No to AI search and AI training.</strong> You stay in normal search.</p>
+<pre><code>User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: Meta-WebIndexer
+User-agent: Amazonbot
+User-agent: Amzn-SearchBot
+User-agent: Amzn-User
+User-agent: MistralAI-Index
+User-agent: MistralAI-User
+User-agent: MistralAI-Training
+User-agent: DuckAssistBot
+User-agent: CCBot
+Disallow: /
+
+User-agent: *
+Allow: /
+</code></pre>
+<p>This file does not take you out of Google AI Overviews and AI Mode. For that, use the <a href="https://support.google.com/webmasters/answer/16908024">Search Console setting</a>.</p>
+<h2 id="robotstxt-is-a-polite-request">robots.txt is a polite request</h2>
+<p>Good bots follow it. Not all bots are good, and not all AI tools follow it for live visits. A <a href="https://arxiv.org/abs/2611.30546">November 2026 study</a> found that the OpenAI and xAI search tools it tested did not. If you must keep a page private, put it behind a login.</p>
+<p>Blocking late does little. A <a href="https://arxiv.org/abs/2612.05667">120 day test</a> found that pages already stored were still used after the site said no.</p>
+<h2 id="check-your-firewall">Check your firewall</h2>
+<p>This is the problem people miss most. Your robots.txt says yes, and your firewall says no.</p>
+<ul>
+<li>Look for settings called &quot;Block AI bots&quot;, &quot;Bot Fight Mode&quot; or &quot;Super Bot Fight Mode&quot;.</li>
+<li>Perplexity says that Cloudflare&#39;s Bot Fight Mode <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers">can still stop its bots</a>, even with a rule that allows them.</li>
+<li>Look at your server logs for the bot names above. Many 403 or 429 answers mean they are being turned away.</li>
+</ul>
+<h2 id="is-that-bot-real">Is that bot real?</h2>
+<p>Anyone can use the name &quot;GPTBot&quot;. To be sure, compare the visitor&#39;s IP address with the company&#39;s own list:</p>
+<ul>
+<li>OpenAI: <a href="https://openai.com/searchbot.json">search</a>, <a href="https://openai.com/chatgpt-user.json">visitor</a>, <a href="https://openai.com/gptbot.json">training</a></li>
+<li>Perplexity: <a href="https://www.perplexity.ai/perplexitybot.json">search</a>, <a href="https://www.perplexity.ai/perplexity-user.json">visitor</a></li>
+<li>Google: <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests">how to verify</a></li>
+<li>DuckDuckGo: <a href="https://duckduckgo.com/duckassistbot.json">list</a></li>
+</ul>
+
+<h2>Read next</h2>
+<ul class="next"><li><a href="get-cited-by-each-ai-tool.html">How to get cited by ChatGPT, Google AI and Perplexity</a></li><li><a href="checklist.html">GEO checklist: 40 checks for AI search</a></li><li><a href="where-to-get-mentioned.html">Where to get mentioned for AI search: 34 sites checked</a></li><li><a href="measuring.html">How to measure GEO and AI visibility for free</a></li></ul>
+</main>
+<footer class="w"><p>All pages: <a href="./">Home</a> · <a href="geo-vs-seo-vs-aeo.html">GEO vs SEO</a> · <a href="get-cited-by-each-ai-tool.html">Get cited</a> · <a href="checklist.html">Checklist</a> · <a href="30-day-plan.html">30 day plan</a> · <a href="writing-pages.html">Writing</a> · <a href="where-to-get-mentioned.html">Get mentioned</a> · <a href="measuring.html">Measuring</a> · <a href="templates.html">Templates</a> · <a href="ai-bots.html">AI bots</a> · <a href="by-type-of-site.html">By site type</a> · <a href="buying-geo-help.html">Buying help</a> · <a href="tools.html">Tools</a> · <a href="research.html">Research</a> · <a href="official-rules.html">Official rules</a> · <a href="faq.html">FAQ</a></p><p>Written by <a href="https://github.com/ckgiri">CK Giri</a>. Last changed <time datetime="2027-01-01">1 January 2027</time>. Free to copy (CC0). <a href="https://github.com/ckgiri/Awesome-GEO">Awesome-GEO on GitHub</a> · <a href="https://github.com/ckgiri/Awesome-GEO/issues">Report a mistake</a> · <a href="https://ckgiri.github.io/">More free guides and tools</a></p></footer>
+</body>
+</html>
