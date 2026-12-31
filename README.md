@@ -39,7 +39,6 @@
 - [What to avoid](#what-to-avoid)
 - [Questions people ask](#questions-people-ask)
 - [Words you will meet](#words-you-will-meet)
-- [Related lists](#related-lists)
 - [How this list is checked](#how-this-list-is-checked)
 
 ## What is GEO?
@@ -589,17 +588,6 @@ Find the page it links to and get that page fixed. State the correct fact clearl
 | **RAG** | Retrieval-augmented generation: find pages first, then write |
 | **Share of voice** | How often you appear compared with rivals |
 | **Zero-click** | A search that ends without a visit to any site |
-
-## Related lists
-
-- [amplifying-ai/awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) - A wide list with news, events and agencies.
-- [deeflect/awesome-geo](https://github.com/deeflect/awesome-geo) - Scores free sites where you can create a profile.
-- [luka2chat/awesome-geo](https://github.com/luka2chat/awesome-geo) - Tools, articles and videos.
-- [aldegad/awesome-geo](https://github.com/aldegad/awesome-geo) - Official documents, in six languages.
-- [elmohq/awesome-answer-engine-optimization](https://github.com/elmohq/awesome-answer-engine-optimization) - Exact names of every AI bot.
-- [DavidHuji/Awesome-GEO](https://github.com/DavidHuji/Awesome-GEO) - Research papers by year.
-- [awesome-geo-cn](https://github.com/LLM-X-Factorer/awesome-geo-cn) - Chinese AI search: Doubao, Qwen, Kimi, DeepSeek.
-- [awesome-seo](https://github.com/i365dev/awesome-seo) - The wider SEO field.
 
 ## How this list is checked
 
